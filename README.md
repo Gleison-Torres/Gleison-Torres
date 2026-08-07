@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Olá! Eu sou Gleison 👋
+# Hi there 👋
 
 💻 Desenvolvedor Python em formação
 🐍 Python | Django | FastAPI | SQL
