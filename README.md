@@ -1,30 +1,38 @@
-# Hi there 👋
+# Olá 👋
 
-💻 Desenvolvedor Python em formação
-🐍 Python | Django | FastAPI | SQL
-🌐 APIs REST | Git | GitHub
-📚 Estudando Análise e Desenvolvimento de Sistemas
+Desenvolvedor Python formado em **Análise e Desenvolvimento de Sistemas**, com foco em **backend, APIs REST e bancos de dados relacionais**.
 
-## 🚀 Tecnologias
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gleison-torres-a782051a2)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gleisontorres46@gmail.com)
 
-- Python
-- Django / Django REST Framework
-- FastAPI
-- SQL / SQLite / PostgreSQL
-- HTML / CSS / JavaScript
-- Git / GitHub
+---
 
-## 📌 Projetos em destaque
+### 🚀 Tecnologias e Ferramentas
 
-### Financial
-Sistema de controle financeiro desenvolvido com Django,
-autenticação de usuários e gerenciamento de despesas.
-Sistema em fase de desenvolvimento.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DjangoREST](https://img.shields.io/badge/DRF-ff1709?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## 🎯 Atualmente estudando
+---
 
-- APIs REST
-- Django REST Framework
-- FastAPI
-- PostgreSQL
-- Testes automatizados
+### 📌 Projetos em Destaque
+
+#### 💰 [Financial (v1.0.0)](https://github.com/Gleison-Torres/financial)
+Sistema de controle financeiro pessoal desenvolvido com **Django** e **PostgreSQL**.
+* **Destaques:** Autenticação de usuários com ativação por e-mail, gerenciamento de despesas e suíte de testes automatizados.
+* **Status:** Release `v1.0.0` publicado.
+
+
+---
+
+### 🎯 Foco Atual
+* Aprofundando estudos em **Testes Automatizados**, **Arquitetura de APIs REST** e boas práticas com **Django REST Framework** e **FastAPI**.
+* Experiência prática também com **redes e troubleshooting** (NOC / FortiGate), o que me ajuda a pensar em aplicações mais resilientes.
