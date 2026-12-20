@@ -36,3 +36,10 @@ Sistema de controle financeiro pessoal desenvolvido com **Django** e **PostgreSQ
 ### 🎯 Foco Atual
 * Aprofundando estudos em **Testes Automatizados**, **Arquitetura de APIs REST** e boas práticas com **Django REST Framework** e **FastAPI**.
 * Experiência prática também com **redes e troubleshooting** (NOC / FortiGate), o que me ajuda a pensar em aplicações mais resilientes.
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gleison-Torres/Gleison-Torres/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gleison-Torres/Gleison-Torres/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Gleison-Torres/Gleison-Torres/output/github-contribution-grid-snake.svg">
+</picture>
