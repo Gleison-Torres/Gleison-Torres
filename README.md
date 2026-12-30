@@ -25,11 +25,13 @@ Desenvolvedor Python formado em **Análise e Desenvolvimento de Sistemas**, com 
 
 ### 📌 Projetos em Destaque
 
-#### 💰 [Financial (v1.0.0)](https://github.com/Gleison-Torres/financial)
-Sistema de controle financeiro pessoal desenvolvido com **Django** e **PostgreSQL**.
-* **Destaques:** Autenticação de usuários com ativação por e-mail, gerenciamento de despesas e suíte de testes automatizados.
-* **Status:** Release `v1.0.0` publicado.
+#### 💰 [Financial (v1.1.0)](https://github.com/Gleison-Torres/financial)
 
+Sistema de controle financeiro pessoal desenvolvido com **Django e PostgreSQL**.
+
+- **Destaques:** Autenticação de usuários com ativação por e-mail, gerenciamento de despesas, compras parceladas, despesas recorrentes e suíte de testes automatizados.
+- **Novidade na v1.1.0:** Card de resumo com o total de despesas recorrentes, considerando o mês e ano selecionados.
+- **Status:** Release [v1.1.0](https://github.com/Gleison-Torres/financial/releases/tag/v1.1.0) publicada.
 
 ---
 
